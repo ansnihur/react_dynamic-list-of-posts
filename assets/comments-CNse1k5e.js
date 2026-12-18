@@ -1,1 +1,0 @@
-import{c as e}from"./index-drZtqAlR.js";const n=t=>e.get(`/comments?postId=${t}`),s=(t,o)=>e.post("/comments",{postId:t,...o}),r=t=>e.delete(`/comments/${t}`);export{s as addComment,r as deleteComment,n as getPostComments};
